@@ -68,3 +68,5 @@ else:
 #End of program
 Follow the instructions displayed to enter the three course names and scores
 The program will calculate the total score, average, individual grades and semester result
+#Reflection:
+I could still recognise my grading conditions, score validation, calculations and the final decision. However, the final output were made into a more attractive visual interface. In my tests with both the app and python, i got the same answers. The AI added a more visual layout that made the app easier to use. Students could use my app to check their grades. I would improve the interface and test with more users.
